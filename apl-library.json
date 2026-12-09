@@ -1,20 +1,20 @@
 {
-  "name": "chatbot_flow",
-  "package": "chatbot-flow",
-  "version": "1.0.0",
-  "title": "مكتبة chatbot_flow — مكتبة chatbot_flow للغة APL للغة APL",
-  "description": "مكتبة chatbot_flow للغة APL. كلمات عربية للغة APL تلف حزمة chatbot_flow.",
-  "entry": "chatbot_flow_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "chatbot-flow"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "chatbot_flow"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-chatbot_flow"
+ "name": "chatbot_flow",
+ "package": "chatbot-flow",
+ "version": "1.0.0",
+ "title": "مكتبة chatbot_flow للغة APL",
+ "description": "مكتبة chatbot_flow للغة APL. كلمات عربية للغة APL تلف حزمة chatbot_flow.",
+ "entry": "chatbot_flow_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "chatbot-flow"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "chatbot_flow"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-chatbot_flow"
 }
